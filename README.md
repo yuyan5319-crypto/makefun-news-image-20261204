@@ -48,6 +48,16 @@ python3 draw.py   # writes entry.png
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+## Verify
+
+`main.ts` validates `entry.png` before copying it: it checks the PNG
+signature and enforces the 1 MiB size cap, failing with a clear error
+otherwise. Verify locally with:
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
 ## Sources and dating
 
 Stories are events of 4 December 2026 UTC, or events first reported on
